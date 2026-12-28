@@ -1,0 +1,1 @@
+{"id":"1","type":"eval","code":"({ua:navigator.userAgent,tz:Intl.DateTimeFormat().resolvedOptions().timeZone,href:location.href,chrome:typeof chrome,rt:typeof chrome!=='undefined'&&!!chrome.runtime})"}
