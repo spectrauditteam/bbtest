@@ -1,1 +1,1 @@
-{"id":"1","type":"eval","code":"({ua:navigator.userAgent,tz:Intl.DateTimeFormat().resolvedOptions().timeZone,href:location.href,chrome:typeof chrome,rt:typeof chrome!=='undefined'&&!!chrome.runtime})"}
+{"id":"1","type":"eval","code":"({ua:navigator.userAgent,tz:Intl.DateTimeFormat().resolvedOptions().timeZone,scr:[screen.width,screen.height],vp:[innerWidth,innerHeight],chrome:typeof chrome,rt:typeof chrome!=='undefined'&&!!chrome.runtime,href:location.href,at:new Date().toISOString()})"}
